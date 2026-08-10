@@ -4,7 +4,7 @@ Este projeto apresenta a modelagem conceitual de um sistema de IA Conversacional
 
 A estrutura foi desenvolvida com foco na lógica de Processamento de Linguagem Natural (NLP) aplicada à nuvem Microsoft Azure.
 
-## 📐 Modelagem do Sistema
+## Modelagem do Sistema
 
 ### 1. Intenções (Intents)
 Representam o que o usuário deseja que aconteça no ambiente residencial.
